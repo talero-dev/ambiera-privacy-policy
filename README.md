@@ -1,8 +1,8 @@
 # Privacy Policy — Ambiera
 
-**Last updated:** December 2, 2026
+**Last updated:** November 9, 2026
 
-This policy explains what data the **Ambiera — Focus Sounds** app (package `com.talero.ambiera`, "the app") collects, how it is used and with whom it is shared. It applies only to this app, distributed through Google Play. The app is published by **Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps** ("we", "us"), registered in the Registry of Entrepreneurs of Georgia (National Agency of Public Registry), identification number 306553501, based in Tbilisi, Georgia.
+This policy explains what data the **Ambiera — Focus Sounds** app (package `com.talero.ambiera`, "the app") collects, how it is used and with whom it is shared. It applies only to this app, distributed through Google Play.
 
 ---
 
@@ -47,8 +47,6 @@ We do not sell your data. Sharing is limited to the Google services in section 3
 - **Legitimate interest** — usage analytics, crash diagnostics, fraud prevention and non-personalised ads.
 - **Consent** — personalised ads, where applicable. In the European Economic Area, the United Kingdom and Switzerland, consent is requested through Google's privacy messaging before personalised ads are shown. You can change or withdraw it at any time in the app under **Settings → Ad Privacy Options**.
 
-Talero Apps is established in Georgia, outside the European Union, the European Economic Area and the United Kingdom. We have not designated a representative under Article 27 of the GDPR or the UK GDPR; you can contact us directly at talero.dev@gmail.com.
-
 ## 7. Your rights and choices
 At any time you can:
 - **Reset or delete your advertising ID** — Android Settings › Google › All services › Ads (wording varies by device);
@@ -66,9 +64,7 @@ The app is intended for people aged **13 and over** and is not directed at child
 We may update this policy to reflect changes to the app or to the law. The date of the latest update is shown at the top. Significant changes will be announced in the app's Google Play listing.
 
 ## 11. Contact
-**Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps  
-**Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry), identification number 306553501  
-**Location:** Tbilisi, Georgia (postal address available on request at talero.dev@gmail.com)  
+**Data controller:** Talero
 **Privacy contact:** talero.dev@gmail.com
 
 ---
