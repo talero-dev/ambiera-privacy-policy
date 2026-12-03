@@ -2,7 +2,7 @@
 
 **Last updated:** December 3, 2026
 
-This policy explains what data the **Ambiera — Focus Sounds** app (package `com.talero.ambiera`, "the app") collects, how it is used and with whom it is shared. It applies only to this app, distributed through Google Play. The app is published by **Leu Krasouski, trading as Talero Apps** ("we", "us"), based in Warsaw, Poland.
+This policy explains what data the **Ambiera — Focus Sounds** app (package `com.talero.ambiera`, "the app") collects, how it is used and with whom it is shared. It applies only to this app, distributed through Google Play. The app is published by **Leu Krasouski, trading as Talero Apps** (sole trader registered in Poland, NIP 9522253012, REGON 527911009) ("we", "us"), based in Warsaw, Poland.
 
 ---
 
@@ -66,8 +66,8 @@ The app is intended for people aged **13 and over** and is not directed at child
 We may update this policy to reflect changes to the app or to the law. The date of the latest update is shown at the top. Significant changes will be announced in the app's Google Play listing.
 
 ## 11. Contact
-**Data controller:** Leu Krasouski, trading as Talero Apps  
-**Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)  
+**Data controller:** Leu Krasouski, trading as Talero Apps (sole trader registered in Poland, NIP 9522253012, REGON 527911009)  
+**Address:** ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland  
 **Privacy contact:** talero.dev@gmail.com
 
 ---
