@@ -1,8 +1,8 @@
 # Privacy Policy — Ambiera
 
-**Last updated:** November 9, 2026
+**Last updated:** December 3, 2026
 
-This policy explains what data the **Ambiera — Focus Sounds** app (package `com.talero.ambiera`, "the app") collects, how it is used and with whom it is shared. It applies only to this app, distributed through Google Play.
+This policy explains what data the **Ambiera — Focus Sounds** app (package `com.talero.ambiera`, "the app") collects, how it is used and with whom it is shared. It applies only to this app, distributed through Google Play. The app is published by **Leu Krasouski, trading as Talero Apps** ("we", "us"), based in Warsaw, Poland.
 
 ---
 
@@ -47,6 +47,8 @@ We do not sell your data. Sharing is limited to the Google services in section 3
 - **Legitimate interest** — usage analytics, crash diagnostics, fraud prevention and non-personalised ads.
 - **Consent** — personalised ads, where applicable. In the European Economic Area, the United Kingdom and Switzerland, consent is requested through Google's privacy messaging before personalised ads are shown. You can change or withdraw it at any time in the app under **Settings → Ad Privacy Options**.
 
+The data controller is established in the European Union (Poland), so no representative under Article 27 of the GDPR is needed. We have not appointed a representative in the United Kingdom; you can contact us directly at talero.dev@gmail.com. You also have the right to lodge a complaint with the Polish supervisory authority, the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, UODO, [uodo.gov.pl](https://uodo.gov.pl)), or with the data protection authority of your own EU/EEA country.
+
 ## 7. Your rights and choices
 At any time you can:
 - **Reset or delete your advertising ID** — Android Settings › Google › All services › Ads (wording varies by device);
@@ -64,7 +66,8 @@ The app is intended for people aged **13 and over** and is not directed at child
 We may update this policy to reflect changes to the app or to the law. The date of the latest update is shown at the top. Significant changes will be announced in the app's Google Play listing.
 
 ## 11. Contact
-**Data controller:** Talero
+**Data controller:** Leu Krasouski, trading as Talero Apps  
+**Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)  
 **Privacy contact:** talero.dev@gmail.com
 
 ---
